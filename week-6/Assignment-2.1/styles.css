@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(238, 1, 1);
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+/* NAV */
+nav{
+    background-color: white;
+    height:50px;
+    display:flex;
+    align-items:center;
+    padding-left:70px;
+}
+
+nav p{
+    color: red;
+}
+
+/* MAIN */
+main{
+    color:white;
+    padding:40px 60px;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+
+main img{
+    max-width: 250px;
+}
+
+.card{
+    padding:40px 60px;
+    display:flex;
+    gap:20px;
+    flex-wrap: wrap;
+    position: fixed;
+    top:350px
+
+}
+.card section{
+    background-color: rgb(75, 0, 0);
+    width: 32.33%;
+    padding: 60px 40px;
+    min-height: 320px;
+}
+
+.card h4{
+    margin-bottom:15px;
+    color:white;
+}
+
+.card p{
+    color: rgb(188, 44, 44);
+}
